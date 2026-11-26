@@ -1,0 +1,11 @@
+[22552:26588:1126/222955.420:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[22552:26724:1126/222955.571:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[22552:26588:1126/222955.594:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[26600:17904:1126/223004.418:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-1D79E1FFC0D25B9030042A1DF6F03EDA will be ignored
+[21456:4076:1126/223005.106:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-A00365A93E481B24EC47F5AEF47B261C will be ignored
+[11256:25928:1126/223005.240:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[7032:9560:1126/223005.716:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 41
+[7032:9560:1126/223006.772:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[7032:9560:1126/223006.847:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[7032:9560:1126/223016.759:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[22552:26588:1126/223027.876:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
