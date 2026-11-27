@@ -1,13 +1,13 @@
-[15624:22532:1126/223051.157:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[15624:9868:1126/223051.293:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[15624:22532:1126/223051.309:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[7448:25436:1126/223101.453:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-0675944618EE2148AD0E441F51759EE4 will be ignored
-[27192:14668:1126/223101.794:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-BCC6518EE0EE5CD762526919CF55EE13 will be ignored
-[23024:14136:1126/223102.170:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 9
-[23024:14136:1126/223102.462:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[23024:14136:1126/223103.206:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[23024:14136:1126/223118.109:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[23024:14136:1126/223129.783:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5760:12320:1126/223141.053:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-ED8E477B2E40238CEFA234B537105B61 will be ignored
-[5760:12320:1126/223141.053:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-ED8E477B2E40238CEFA234B537105B61 will be ignored
-[15624:22532:1126/223141.475:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[13884:864:1127/180937.439:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[13884:24868:1127/180937.741:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[13884:864:1127/180937.856:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[27296:15008:1127/180951.231:ERROR:backend_impl.cc(989)] Critical error found -8
+[27296:15008:1127/180951.437:WARNING:storage_block-inl.h(138)] Failed data load.
+[27296:26832:1127/180951.594:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 13
+[27324:26216:1127/180952.565:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-13B4F8540A84BA188525ADF4D3525C39 will be ignored
+[22984:26436:1127/180952.899:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-5A6D5A28200239E72C623A31D886FD2A will be ignored
+[27296:26832:1127/180954.241:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[27296:26832:1127/181006.226:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[27296:26832:1127/181018.230:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[13884:7736:1127/191351.242:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[13884:864:1127/194313.677:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
