@@ -1,11 +1,5 @@
-[15320:1608:1130/115205.822:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[15320:21580:1130/115206.254:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[15320:1608:1130/115206.397:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[3164:15000:1130/115216.718:WARNING:backend_impl.cc(1764)] Destroying invalid entry.
-[3164:15000:1130/115216.720:ERROR:backend_impl.cc(989)] Critical error found -8
-[3164:15000:1130/115216.887:WARNING:storage_block-inl.h(138)] Failed data load.
-[3164:15000:1130/115216.888:WARNING:storage_block-inl.h(138)] Failed data load.
-[3164:15000:1130/115216.890:ERROR:entry_impl.cc(955)] Failed to save user data
-[15752:9320:1130/115219.050:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-D9697A8B83EFB2968D9D161CCCAF8758 will be ignored
-[15320:1608:1130/115735.719:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[15320:1608:1130/143112.137:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[17664:8720:1130/143830.754:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[17664:2320:1130/143830.964:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[17664:8720:1130/143831.034:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[2712:3960:1130/143840.462:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-9D83579129CEE253C819B2837E5AA886 will be ignored
+[17664:8720:1130/150411.549:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
