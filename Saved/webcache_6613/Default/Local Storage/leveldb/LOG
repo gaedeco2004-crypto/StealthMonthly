@@ -1,3 +1,6 @@
-2026/12/04-13:07:02.491 1f84 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/04-13:07:02.516 1f84 Recovering log #4
-2026/12/04-13:07:02.529 1f84 Reusing old log C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/000004.log 
+2026/12/04-13:19:44.710 3e40 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/04-13:19:44.757 3e40 Recovering log #4
+2026/12/04-13:19:44.780 3e40 Reusing old log C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/000004.log 
+2026/12/04-14:27:19.557 7bc Level-0 table #7: started
+2026/12/04-14:27:19.569 7bc Level-0 table #7: 62875 bytes OK
+2026/12/04-14:27:19.572 7bc Delete type=0 #4
