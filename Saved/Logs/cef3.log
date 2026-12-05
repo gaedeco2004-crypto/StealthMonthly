@@ -1,11 +1,6 @@
-[7576:18940:1204/131943.951:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[7576:2160:1204/131944.169:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[7576:18940:1204/131944.203:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[1820:6172:1204/131954.419:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 11
-[24676:3836:1204/131954.706:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-DA683852BACFAA789F7336A3EE673263 will be ignored
-[1820:6172:1204/131955.731:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[1820:6172:1204/131956.382:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[1820:6172:1204/132008.044:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[1820:6172:1204/132016.385:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[1820:6172:1204/132224.979:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
-[7576:18940:1204/142719.791:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[10276:9576:1205/150717.751:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[10276:21236:1205/150718.117:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[10276:9576:1205/150718.238:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5108:18788:1205/150736.018:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-9D4781BBBFD8A9FDA686EE2B27235E20 will be ignored
+[10276:9576:1205/165027.529:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[10276:9576:1205/165333.301:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
