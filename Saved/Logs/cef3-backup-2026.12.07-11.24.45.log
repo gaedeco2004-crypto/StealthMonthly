@@ -1,0 +1,9 @@
+[15972:14964:1207/112951.137:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[15972:11836:1207/112951.506:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[15972:14964:1207/112951.655:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18488:16096:1207/113018.923:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-D2A0703370F7B42AF78563BA1E328F7D will be ignored
+[15972:14964:1207/113306.918:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[15972:14964:1207/113311.951:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[15972:14964:1207/121426.318:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[15972:14964:1207/121431.346:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[15972:14964:1207/122445.906:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
