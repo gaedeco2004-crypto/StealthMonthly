@@ -1,7 +1,0 @@
-[21064:25480:1205/170325.869:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[21064:9492:1205/170326.042:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[21064:25480:1205/170326.066:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[4208:23648:1205/170337.954:ERROR:backend_impl.cc(989)] Critical error found -8
-[4208:23648:1205/170339.578:WARNING:storage_block-inl.h(138)] Failed data load.
-[24096:18312:1205/170339.726:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3E52A87CAD2BC6C0671D6032B4F310D6 will be ignored
-[21064:25480:1205/170525.842:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
