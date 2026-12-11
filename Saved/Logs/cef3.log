@@ -1,9 +1,109 @@
-[17984:13996:1211/005005.336:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[17984:12984:1211/005005.700:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[17984:13996:1211/005005.837:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[19444:22504:1211/005056.128:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 11
-[19444:22504:1211/005057.423:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[19444:22504:1211/005057.713:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[19444:22504:1211/005109.029:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[19444:22504:1211/005118.328:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[17984:13996:1211/010140.822:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[21036:7612:1211/174348.702:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[21036:11424:1211/174349.165:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[21036:7612:1211/174349.336:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[20448:24276:1211/174404.592:ERROR:backend_impl.cc(989)] Critical error found -8
+[20448:24276:1211/174404.623:WARNING:storage_block-inl.h(138)] Failed data load.
+[20448:24276:1211/174404.623:WARNING:storage_block-inl.h(138)] Failed data load.
+[20448:24276:1211/174404.627:WARNING:storage_block-inl.h(138)] Failed data load.
+[20448:24276:1211/174404.628:ERROR:entry_impl.cc(955)] Failed to save user data
+[20448:24276:1211/174404.628:ERROR:entry_impl.cc(955)] Failed to save user data
+[22432:8688:1211/174405.598:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A4F32F4517C643039269B80218BB8553 will be ignored
+[21036:6216:1211/174407.631:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[20448:17316:1211/174408.359:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[20448:17316:1211/174409.040:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[12280:11276:1211/174410.388:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12280:3676:1211/174410.899:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12280:3676:1211/174410.901:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12280:3676:1211/174410.903:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20448:17316:1211/174411.305:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174411.313:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174411.330:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174411.338:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174411.342:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174411.355:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174411.355:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174411.355:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[12280:3676:1211/174411.355:WARNING:stun_port.cc(442)] Port[1300c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12280:3676:1211/174411.356:WARNING:stun_port.cc(442)] Port[1665400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12280:3676:1211/174411.356:WARNING:stun_port.cc(442)] Port[1666c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20448:17316:1211/174411.365:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174411.381:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20448:17316:1211/174411.381:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20448:17316:1211/174411.381:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[12280:3676:1211/174411.382:WARNING:stun_port.cc(442)] Port[1300c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12280:3676:1211/174411.382:WARNING:stun_port.cc(442)] Port[1665400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12280:3676:1211/174411.382:WARNING:stun_port.cc(442)] Port[1666c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20448:17316:1211/174411.401:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174411.402:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174411.402:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[12280:3676:1211/174411.404:WARNING:stun_port.cc(442)] Port[1300c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12280:3676:1211/174411.404:WARNING:stun_port.cc(442)] Port[1665400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[12280:3676:1211/174411.404:WARNING:stun_port.cc(442)] Port[1666c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21036:6216:1211/174412.274:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[21036:7612:1211/174412.930:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[21036:7612:1211/174412.931:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[21036:7612:1211/174412.931:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[21036:7612:1211/174412.931:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[21036:6216:1211/174412.951:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[20424:15784:1211/174414.585:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:11056:1211/174414.813:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:11056:1211/174414.813:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:11056:1211/174414.814:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20448:17316:1211/174415.286:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174415.286:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174415.288:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174415.303:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174415.304:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174415.304:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174415.304:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174415.304:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174415.306:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174415.306:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174415.306:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174415.307:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174415.308:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20448:17316:1211/174415.308:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20448:17316:1211/174415.308:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20424:11056:1211/174415.315:WARNING:stun_port.cc(442)] Port[1b8b000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.316:WARNING:stun_port.cc(442)] Port[1b8b800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.316:WARNING:stun_port.cc(442)] Port[1b8bc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.316:WARNING:stun_port.cc(442)] Port[1b8b000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.316:WARNING:stun_port.cc(442)] Port[1b8b800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.316:WARNING:stun_port.cc(442)] Port[1b8bc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.329:WARNING:stun_port.cc(442)] Port[1b8b000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.329:WARNING:stun_port.cc(442)] Port[1b8b800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174415.329:WARNING:stun_port.cc(442)] Port[1b8bc00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20448:17316:1211/174420.921:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[20424:15784:1211/174424.835:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:15784:1211/174424.858:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:11056:1211/174424.872:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:11056:1211/174424.872:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20424:11056:1211/174424.873:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20448:17316:1211/174424.950:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174424.951:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174424.952:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174424.966:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174424.968:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20448:17316:1211/174424.968:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20448:17316:1211/174424.968:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20424:11056:1211/174424.968:WARNING:stun_port.cc(442)] Port[1b89400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.968:WARNING:stun_port.cc(442)] Port[1b8b000:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.969:WARNING:stun_port.cc(442)] Port[1b8b800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20448:17316:1211/174424.971:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174424.971:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20448:17316:1211/174424.972:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174424.972:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174424.972:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20448:17316:1211/174424.972:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174424.972:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20448:17316:1211/174424.972:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20424:11056:1211/174424.972:WARNING:stun_port.cc(442)] Port[1b89400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.972:WARNING:stun_port.cc(442)] Port[1b8b000:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.972:WARNING:stun_port.cc(442)] Port[1b8b800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.972:WARNING:stun_port.cc(442)] Port[1b89400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.972:WARNING:stun_port.cc(442)] Port[1b8b000:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20424:11056:1211/174424.972:WARNING:stun_port.cc(442)] Port[1b8b800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20448:17316:1211/174429.295:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[2904:22732:1211/174633.949:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[21036:6216:1211/181835.655:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[21036:7612:1211/192540.778:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
