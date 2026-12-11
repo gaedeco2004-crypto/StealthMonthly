@@ -1,0 +1,59 @@
+[9500:12516:1210/180618.924:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[9500:3860:1210/180619.282:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[9500:12516:1210/180619.405:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[21512:18380:1210/180631.766:WARNING:backend_impl.cc(1543)] Messed up entry found.
+[21512:18380:1210/180631.766:ERROR:backend_impl.cc(989)] Critical error found -8
+[21512:18380:1210/180631.803:WARNING:storage_block-inl.h(138)] Failed data load.
+[21512:18380:1210/180631.803:WARNING:storage_block-inl.h(138)] Failed data load.
+[21512:18380:1210/180631.809:WARNING:storage_block-inl.h(138)] Failed data load.
+[21512:18380:1210/180631.812:ERROR:entry_impl.cc(955)] Failed to save user data
+[21512:18380:1210/180631.812:ERROR:entry_impl.cc(955)] Failed to save user data
+[12056:13580:1210/180632.261:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-7EC544B707DE07B5561938351ABBFDBE will be ignored
+[21512:19064:1210/180634.711:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[21512:19064:1210/180634.712:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21512:19064:1210/180634.771:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[14432:7744:1210/180635.285:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[14432:7272:1210/180635.366:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[14432:7272:1210/180635.367:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[14432:7272:1210/180635.377:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[9500:21940:1210/180642.724:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[9500:12516:1210/180642.890:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[9500:12516:1210/180642.891:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[9500:12516:1210/180642.891:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[9500:12516:1210/180642.891:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[9500:21940:1210/180642.901:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[14320:17096:1210/180643.173:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[14320:3668:1210/180643.351:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[14320:3668:1210/180643.351:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[14320:3668:1210/180643.351:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21512:19064:1210/180643.447:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[21512:19064:1210/180643.453:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[21512:19064:1210/180643.460:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[21512:19064:1210/180643.472:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[21512:19064:1210/180643.476:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[21512:19064:1210/180643.492:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[21512:19064:1210/180643.496:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[21512:19064:1210/180643.496:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[21512:19064:1210/180643.496:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[14320:3668:1210/180643.496:WARNING:stun_port.cc(442)] Port[18f7400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[14320:3668:1210/180643.496:WARNING:stun_port.cc(442)] Port[2050800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[14320:3668:1210/180643.496:WARNING:stun_port.cc(442)] Port[2051000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21512:19064:1210/180643.496:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[21512:19064:1210/180643.496:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[21512:19064:1210/180643.496:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[14320:3668:1210/180643.497:WARNING:stun_port.cc(442)] Port[18f7400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[14320:3668:1210/180643.497:WARNING:stun_port.cc(442)] Port[2050800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[14320:3668:1210/180643.497:WARNING:stun_port.cc(442)] Port[2051000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21512:19064:1210/180643.513:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[21512:19064:1210/180643.514:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[21512:19064:1210/180643.514:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[14320:3668:1210/180643.514:WARNING:stun_port.cc(442)] Port[18f7400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[14320:3668:1210/180643.514:WARNING:stun_port.cc(442)] Port[2050800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[14320:3668:1210/180643.514:WARNING:stun_port.cc(442)] Port[2051000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21512:19064:1210/180646.469:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[14320:17096:1210/180647.136:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21512:19064:1210/180655.847:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21512:19064:1210/180656.027:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21512:19064:1210/180708.081:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[14432:10100:1210/180854.307:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-4021B6EAADE96E0C460739B5AFB99E1E will be ignored
+[9500:12516:1210/182524.605:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
