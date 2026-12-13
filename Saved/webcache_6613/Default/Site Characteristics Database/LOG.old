@@ -1,5 +1,1 @@
-2026/12/13-23:01:51.096 6d6c Log #3: 33 ops saved to Table #4 OK
-2026/12/13-23:01:51.107 6d6c Archiving C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Site Characteristics Database/000003.log: OK
-2026/12/13-23:01:51.107 6d6c Table #4: 33 entries OK
-2026/12/13-23:01:51.108 6d6c Archiving C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001: OK
-2026/12/13-23:01:51.122 6d6c **** Repaired leveldb C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Site Characteristics Database; recovered 1 files; 606 bytes. Some data may have been lost. ****
+2026/12/13-23:01:51.125 6d6c Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
