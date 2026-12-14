@@ -1,5 +1,1 @@
-2026/12/14-21:18:38.108 7858 Log #3: 58 ops saved to Table #4 OK
-2026/12/14-21:18:38.109 7858 Archiving C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths/000003.log: OK
-2026/12/14-21:18:38.112 7858 Table #4: 58 entries OK
-2026/12/14-21:18:38.113 7858 Archiving C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001: OK
-2026/12/14-21:18:38.116 7858 **** Repaired leveldb C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths; recovered 1 files; 1124 bytes. Some data may have been lost. ****
+2026/12/14-21:18:38.118 7858 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001
