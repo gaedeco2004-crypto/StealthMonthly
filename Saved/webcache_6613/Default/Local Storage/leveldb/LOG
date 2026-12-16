@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 2026/12/16-18:08:47.895 5798 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
 2026/12/16-18:08:47.905 5798 Recovering log #3
 2026/12/16-18:08:47.908 5798 Reusing old log C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+=======
+2026/12/15-21:32:53.076 b6c4 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/15-21:32:53.083 b6c4 Recovering log #3
+2026/12/15-21:32:53.086 b6c4 Reusing old log C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+>>>>>>> Mattia_AI
