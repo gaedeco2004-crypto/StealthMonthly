@@ -1,3 +1,7 @@
-2026/12/16-19:08:26.986 21c8 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/16-19:08:27.048 21c8 Recovering log #3
-2026/12/16-19:08:27.052 21c8 Reusing old log C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/000003.log 
+<<<<<<< Updated upstream
+2026/12/16-23:37:32.947 d524 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/MANIFEST-000001
+=======
+2026/12/16-23:37:11.499 3254 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/MANIFEST-000001
+2026/12/16-23:37:11.507 3254 Recovering log #3
+2026/12/16-23:37:11.509 3254 Reusing old log C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/000003.log 
+>>>>>>> Stashed changes

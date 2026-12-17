@@ -1,7 +1,7 @@
-<<<<<<< Updated upstream
-2026/12/16-23:37:32.947 d524 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/MANIFEST-000001
-=======
-2026/12/16-23:37:11.499 3254 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/16-23:37:11.507 3254 Recovering log #3
-2026/12/16-23:37:11.509 3254 Reusing old log C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/000003.log 
->>>>>>> Stashed changes
+2026/12/17-01:31:17.925 d1b0 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/MANIFEST-000001
+2026/12/17-01:31:17.927 d1b0 Recovering log #3
+2026/12/17-01:31:17.931 d1b0 Level-0 table #6: started
+2026/12/17-01:31:17.934 d1b0 Level-0 table #6: 207 bytes OK
+2026/12/17-01:31:17.934 d1b0 Recovering log #6
+2026/12/17-01:31:17.934 d1b0 Reusing old log C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\Site Characteristics Database/000006.log 
+2026/12/17-01:31:17.935 d1b0 Delete type=0 #3

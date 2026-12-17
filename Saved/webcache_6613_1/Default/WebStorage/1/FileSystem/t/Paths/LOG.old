@@ -1,1 +1,5 @@
-2026/12/16-19:08:44.707 5a54 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001
+2026/12/17-01:31:30.808 d1b0 Log #6: 13 ops saved to Table #7 OK
+2026/12/17-01:31:30.809 d1b0 Archiving C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths/000006.log: OK
+2026/12/17-01:31:30.809 d1b0 Table #7: 13 entries OK
+2026/12/17-01:31:30.811 d1b0 Archiving C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001: OK
+2026/12/17-01:31:30.814 d1b0 **** Repaired leveldb C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths; recovered 1 files; 361 bytes. Some data may have been lost. ****
