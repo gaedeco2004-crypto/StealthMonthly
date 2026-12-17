@@ -1,4 +1,1 @@
-2026/12/16-19:08:44.669 5a54 Log #3: 0 ops saved to Table #4 OK
-2026/12/16-19:08:44.671 5a54 Archiving C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths/000003.log: OK
-2026/12/16-19:08:44.674 5a54 Archiving C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001: OK
-2026/12/16-19:08:44.692 5a54 **** Repaired leveldb C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths; recovered 0 files; 0 bytes. Some data may have been lost. ****
+2026/12/16-19:08:44.707 5a54 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001

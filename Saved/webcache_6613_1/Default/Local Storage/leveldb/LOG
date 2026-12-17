@@ -1,2 +1,8 @@
+<<<<<<< Updated upstream
 2026/12/16-23:37:32.937 bc24 Creating DB C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\Local Storage\leveldb since it was missing.
 2026/12/16-23:37:32.968 bc24 Reusing MANIFEST C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\Local Storage\leveldb/MANIFEST-000001
+=======
+2026/12/16-23:37:11.943 13e8 Reusing MANIFEST C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/16-23:37:11.998 13e8 Recovering log #3
+2026/12/16-23:37:12.023 13e8 Reusing old log C:\Users\gaede\Documents\Unreal Projects\StealthMonthly\Saved\webcache_6613_1\Default\Local Storage\leveldb/000003.log 
+>>>>>>> Stashed changes
