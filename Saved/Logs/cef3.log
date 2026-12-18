@@ -1,13 +1,14 @@
-[17676:7608:1217/232724.892:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[17676:7608:1217/232725.019:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
-[17676:23044:1217/232725.165:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[17676:7608:1217/232725.267:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[4836:1308:1217/232735.833:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A34D8B304F42C512695C173335345972 will be ignored
-[18680:18340:1217/232738.569:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[18680:18340:1217/232738.622:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[18680:18340:1217/232752.671:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[18680:18340:1217/232803.888:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[17676:22520:1217/232939.082:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[17676:22520:1218/005142.487:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[17676:22520:1218/005213.443:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[17676:7608:1218/020439.201:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[6916:19548:1218/113156.961:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[6916:10412:1218/113157.326:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[6916:19548:1218/113157.497:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18680:24168:1218/113210.235:ERROR:backend_impl.cc(989)] Critical error found -8
+[18680:24168:1218/113210.443:WARNING:storage_block-inl.h(138)] Failed data load.
+[13652:10596:1218/113210.903:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-BB19A40B4A09229FF04C58D12098DF6C will be ignored
+[18680:11696:1218/113212.001:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[18680:11696:1218/113212.652:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[18680:11696:1218/113226.647:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[18680:11696:1218/113239.649:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[6916:22480:1218/115411.425:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[6916:22480:1218/131211.455:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[6916:22480:1218/142937.068:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[6916:19548:1218/162156.383:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
