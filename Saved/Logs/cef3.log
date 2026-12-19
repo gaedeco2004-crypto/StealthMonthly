@@ -1,16 +1,6 @@
-[14936:16264:1218/220436.486:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[14936:16264:1218/220436.614:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Chiave non utilizzabile nello stato specificato. (0x8009000B)
-[14936:14204:1218/220436.711:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[14936:16264:1218/220436.847:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[14936:10792:1218/220443.327:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[14936:10792:1218/220443.330:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[14936:10792:1218/220443.333:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[14936:10792:1218/220443.335:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[14936:14204:1218/220447.284:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[14936:14204:1218/220447.291:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[10424:24120:1218/220448.959:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-5043B037E1A23DD50CA0A7DAC26660E5 will be ignored
-[18080:33824:1218/220449.429:ERROR:backend_impl.cc(989)] Critical error found -8
-[18080:33824:1218/220449.429:WARNING:storage_block-inl.h(138)] Failed data load.
-[18080:33824:1218/220449.429:ERROR:entry_impl.cc(1029)] No file for c1030000
-[18080:33824:1218/220449.429:WARNING:storage_block-inl.h(138)] Failed data load.
-[14936:16264:1219/002428.723:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[20040:9520:1219/011934.105:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20040:9520:1219/011934.346:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[20040:23516:1219/011934.494:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[20040:9520:1219/011934.623:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[24460:9960:1219/011948.736:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-04CDF640675413803942157840E4B025 will be ignored
+[20040:9520:1219/024318.932:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
