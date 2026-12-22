@@ -1,9 +1,7 @@
-[4396:10428:1222/094812.314:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[4396:10428:1222/094812.654:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
-[4396:3996:1222/094812.851:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[4396:10428:1222/094812.996:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[23404:22176:1222/094840.043:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-28F9EA5B62D4C7A1D398252745B15AD5 will be ignored
-[4396:10428:1222/094848.961:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[4396:10428:1222/094853.959:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[4396:10428:1222/094859.242:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[4396:10428:1222/155851.618:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[18920:14448:1222/214004.833:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18920:7808:1222/214005.370:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[18920:14448:1222/214005.509:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18920:14448:1222/214743.625:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18920:14448:1222/214748.621:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18920:14448:1222/214753.698:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18920:14448:1222/220814.223:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
