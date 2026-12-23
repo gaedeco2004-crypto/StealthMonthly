@@ -1,19 +1,6 @@
-[43032:11940:1222/225847.674:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[43032:11940:1222/225847.824:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Chiave non utilizzabile nello stato specificato. (0x8009000B)
-[43032:3156:1222/225848.034:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[43032:11940:1222/225848.200:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[43032:3156:1222/225903.202:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[43032:3156:1222/225903.216:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[43032:3156:1222/225903.217:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[43032:3156:1222/225903.219:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[43032:43060:1222/225904.739:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[43032:43060:1222/225904.745:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24008:43572:1222/225904.786:WARNING:backend_impl.cc(1764)] Destroying invalid entry.
-[24008:43572:1222/225904.795:ERROR:backend_impl.cc(989)] Critical error found -8
-[24008:43572:1222/225905.071:WARNING:storage_block-inl.h(138)] Failed data load.
-[24008:43572:1222/225905.071:WARNING:storage_block-inl.h(138)] Failed data load.
-[24008:43572:1222/225905.078:ERROR:entry_impl.cc(955)] Failed to save user data
-[3816:29836:1222/225906.195:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3067E6BB9F4896AF29F1E60B7D8BBA20 will be ignored
-[43032:11940:1223/001500.024:ERROR:device_event_log_impl.cc(196)] [00:14:59.999] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Impossibile trovare elemento. (0x490)
-[43032:11940:1223/001500.336:ERROR:device_event_log_impl.cc(196)] [00:15:00.032] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Dati disponibili esauriti. (0x103)
-[43032:11940:1223/015126.708:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[1852:22960:1223/114607.018:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[1852:22960:1223/114607.185:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Key not valid for use in specified state. (0x8009000B)
+[1852:2912:1223/114607.329:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[1852:22960:1223/114607.467:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[17536:18052:1223/114630.288:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-0FBEF7156286DC5048FCB569AD170AC4 will be ignored
+[1852:22960:1223/120025.933:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
