@@ -1,10 +1,88 @@
-[28120:19684:1228/231518.794:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[28120:2936:1228/231519.821:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[28120:19684:1228/231520.215:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[28120:2936:1228/231530.131:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[28120:2936:1228/231530.137:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[28120:2936:1228/231530.139:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[28120:2936:1228/231530.140:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[28120:30332:1228/231532.463:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[28120:30332:1228/231532.463:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[11728:3104:1228/231535.462:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-47560B34C46393A8054FD60788BFA189 will be ignored
+[9520:9516:1231/124427.185:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[22364:22320:1231/124427.185:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[22364:17920:1231/124427.912:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[22364:22320:1231/124428.783:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[9520:9516:1231/124432.552:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[9520:9516:1231/124432.594:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Chiave non utilizzabile nello stato specificato. (0x8009000B)
+[9520:24064:1231/124432.664:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[9520:9516:1231/124432.764:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[22364:17920:1231/124437.933:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[22364:17920:1231/124437.938:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[22364:17920:1231/124437.939:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[22364:17920:1231/124437.940:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_1\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[9520:24072:1231/124441.489:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[9520:24072:1231/124441.490:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[9520:24072:1231/124441.492:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[9520:24072:1231/124441.493:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata: IO error: C:\Users\matty\Documents\GitHub\Nuova cartella\StealthMonthly\Saved\webcache_6613_2\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[9520:9516:1231/124442.006:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[9520:24072:1231/124442.186:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[9520:24072:1231/124442.194:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[22364:22320:1231/124442.251:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22364:10624:1231/124442.260:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[22364:10624:1231/124442.263:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[23932:23936:1231/124442.468:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-0292C42E6ABBCD2E50E028BF0D5AF2E3 will be ignored
+[23924:24704:1231/124443.834:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22844:22848:1231/124443.916:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-503D5F51200B5E3F957573089736B8AB will be ignored
+[23924:24180:1231/124443.953:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[23924:24180:1231/124443.954:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[23924:24180:1231/124443.954:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[24264:24348:1231/124444.066:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[24264:24348:1231/124444.069:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[24264:24348:1231/124444.069:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[24264:24348:1231/124444.088:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24264:24348:1231/124444.088:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24264:24348:1231/124444.088:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24264:24348:1231/124444.088:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24264:24348:1231/124444.088:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24264:24348:1231/124444.088:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24264:24348:1231/124444.092:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24264:24348:1231/124444.092:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24264:24348:1231/124444.092:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[22364:22320:1231/124445.581:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[9520:9516:1231/124447.570:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[23924:24180:1231/124447.617:WARNING:stun_port.cc(442)] Port[16eac00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[1ed0400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[1ed0c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[16eac00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[1ed0400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[1ed0c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[16eac00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[1ed0400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[23924:24180:1231/124447.620:WARNING:stun_port.cc(442)] Port[1ed0c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[9520:24080:1231/124447.744:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[9520:9516:1231/124447.789:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[9520:9516:1231/124447.790:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[9520:9516:1231/124447.790:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[9520:9516:1231/124447.790:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[9520:24080:1231/124447.863:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[3816:596:1231/124448.147:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[3816:600:1231/124448.250:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[3816:600:1231/124448.250:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[3816:600:1231/124448.251:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[24264:24348:1231/124448.361:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[24264:24348:1231/124448.364:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24264:24348:1231/124448.364:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[24264:24348:1231/124448.364:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[3816:600:1231/124448.365:WARNING:stun_port.cc(442)] Port[222cc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:600:1231/124448.366:WARNING:stun_port.cc(442)] Port[2bb9400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[24264:24348:1231/124448.366:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[24264:24348:1231/124448.366:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[3816:600:1231/124448.366:WARNING:stun_port.cc(442)] Port[2bb9c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[24264:24348:1231/124448.366:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24264:24348:1231/124448.366:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24264:24348:1231/124448.366:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[24264:24348:1231/124448.366:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24264:24348:1231/124448.366:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[24264:24348:1231/124448.366:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[3816:600:1231/124448.366:WARNING:stun_port.cc(442)] Port[222cc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:600:1231/124448.367:WARNING:stun_port.cc(442)] Port[2bb9400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:600:1231/124448.367:WARNING:stun_port.cc(442)] Port[2bb9c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:600:1231/124448.367:WARNING:stun_port.cc(442)] Port[222cc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:600:1231/124448.367:WARNING:stun_port.cc(442)] Port[2bb9400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:600:1231/124448.367:WARNING:stun_port.cc(442)] Port[2bb9c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[3816:596:1231/124453.310:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[9520:9516:1231/124516.217:ERROR:device_event_log_impl.cc(196)] [12:45:16.052] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Impossibile trovare elemento. (0x490)
+[22364:22320:1231/124516.254:ERROR:device_event_log_impl.cc(196)] [12:45:16.053] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Impossibile trovare elemento. (0x490)
+[24256:24260:1231/124703.693:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[22364:22320:1231/124805.188:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[9520:9516:1231/161705.779:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
